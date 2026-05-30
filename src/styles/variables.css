@@ -1,0 +1,19 @@
+:root {
+  --popup-width-action:  240px;
+  --popup-width-product: 320px;
+  --popup-delay-action:   300ms;
+  --popup-delay-product:  400ms;
+  --popup-grace-period:   200ms;
+  --popup-radius:  8px;
+  --popup-shadow:  0 4px 20px rgba(0,0,0,0.15);
+  --popup-bg:      #FFFFFF;
+  --popup-border:  #E0E0E0;
+  --popup-z:       9999;
+  --fade-in:  150ms ease-in;
+  --fade-out: 100ms ease-out;
+  --brand-primary:   #185FA5;
+  --brand-primary-h: #0c4a8f;
+  --color-in-stock:  #166534;
+  --color-low-stock: #92400e;
+  --color-no-stock:  #b91c1c;
+}
